@@ -1673,6 +1673,9 @@ Spiel, nie in einem Fenster, nie beim Start.
   allen zwanzig Sprachdateien (`wellapps.weltgeschichteName` ist der einzige übersetzte Name).
 - App ergänzen: Symbol ablegen, Eintrag in `APPS`, Schlüssel `wellapps.<id>` in jeder Sprache.
   **Die Liste wird in allen sieben Apps gleich gepflegt** (Reihenfolge, IDs, Kurzzeilen).
+- **Ganz oben steht in jeder App „WELLapps"** (Josef, 06.12.2026): das Spieleportal
+  https://wellapps.app/ mit allen Spielen gratis im Browser. Kein Store, deshalb das Feld
+  `url`, das auf iOS und Android den Store-Link ersetzt. Name fest, Kurzzeile `wellapps.wellapps`.
 
 ### Sprachen
 

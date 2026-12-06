@@ -92,6 +92,16 @@ Code auf seinem Rechner laufen.
 
 ## Aktueller Stand
 
+### Version 1.1.6 — Website für AdMob (06.12.2026)
+
+Nur iOS, 1.1.6 (Build 8); Android bleibt bei vc7. Einziger Grund: Im App Store war keine
+Marketing-URL eingetragen, und ohne sie findet AdMob die `app-ads.txt` nicht (FixTheMix iOS
+stand auf „Überprüfung nötig“, Werbung eingeschränkt). `scripts/asc-einreichen.py` setzt jetzt
+in jeder Sprache `marketingUrl` = `https://almaz6380.github.io` (dort liegt die app-ads.txt).
+⚠ Die Adresse aus der Play Console, `almaz6380.github.io/fixthemix/`, antwortet mit 404.
+Nach der Freigabe in AdMob bei FixTheMix iOS „Verify app“ → „Nach Updates suchen“.
+`NEU`: „Kleine Verbesserungen und Fehlerbehebungen.“ Josef: „ja mach fixthemix“.
+
 ### Version 1.1.5 — „Mehr von WellApps“ in den Store-Apps (25.11.2026)
 
 iOS 1.1.5 (Build 7), Android 1.1.5 (vc7). Einziger neuer Inhalt: der Bereich „Mehr von WellApps“

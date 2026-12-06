@@ -28,17 +28,18 @@ import requests
 BUNDLE = 'at.gallab.fixthemix'
 API = 'https://api.appstoreconnect.apple.com'
 
-# Die Versionshinweise stehen auch in CLAUDE.md („Version 1.1.5"). Der Satz zur
-# Anzeige beim Öffnen bleibt drin: Falls 1.1.4 noch in der Prüfung hängt und per
-# `ersetzen` durch 1.1.5 ersetzt wird, bekommen iOS-Nutzer beides auf einmal.
+# Die Versionshinweise stehen auch in CLAUDE.md („Version 1.1.6“).
 NEU = {
-    'de': 'Neu in den Einstellungen: „Mehr von WellApps“ mit unseren anderen Apps. '
-          'Beim Öffnen der App kann gelegentlich eine Anzeige erscheinen – nie beim '
-          'ersten Start und höchstens alle vier Stunden. Kleine Verbesserungen.',
-    'en': 'New in Settings: “More from WellApps” with our other apps. '
-          'An ad may occasionally appear when you open the app – never on the first '
-          'launch and at most once every four hours. Small improvements.',
+    'de': 'Kleine Verbesserungen und Fehlerbehebungen.',
+    'en': 'Small improvements and bug fixes.',
 }
+
+# ⚠ Die Marketing-URL ist die „Entwickler-Website“, auf der AdMob die app-ads.txt
+# sucht. Bis 1.1.5 war sie leer, und FixTheMix iOS blieb in AdMob auf
+# „Überprüfung nötig“ mit eingeschränkter Werbung (06.12.2026). Auf
+# almaz6380.github.io liegt die app-ads.txt mit pub-8860791993288062, wie bei
+# Anigosha und Mahjong Royale (dort überprüft).
+MARKETING_URL = 'https://almaz6380.github.io'
 
 BEARBEITBAR = ('PREPARE_FOR_SUBMISSION', 'DEVELOPER_REJECTED', 'REJECTED',
                'METADATA_REJECTED', 'INVALID_BINARY')
@@ -174,8 +175,9 @@ def main():
         sprache = lok['attributes']['locale']
         text = NEU['de'] if sprache.startswith('de') else NEU['en']
         call('PATCH', f'/v1/appStoreVersionLocalizations/{lok["id"]}', {'data': {
-            'type': 'appStoreVersionLocalizations', 'id': lok['id'], 'attributes': {'whatsNew': text}}})
-        print(f'  Neuerungen gesetzt: {sprache}')
+            'type': 'appStoreVersionLocalizations', 'id': lok['id'],
+            'attributes': {'whatsNew': text, 'marketingUrl': MARKETING_URL}}})
+        print(f'  Neuerungen und Marketing-URL gesetzt: {sprache}')
 
     if arg.nur_vorbereiten:
         print('Nur vorbereitet — nicht eingereicht.')

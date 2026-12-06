@@ -102,8 +102,8 @@ in jeder Sprache `marketingUrl` = `https://almaz6380.github.io` (dort liegt die 
 Nach der Freigabe in AdMob bei FixTheMix iOS „Verify app“ → „Nach Updates suchen“.
 `NEU`: „Kleine Verbesserungen und Fehlerbehebungen.“ Josef: „ja mach fixthemix“.
 **Eingereicht 06.12.2026:** `ios-release` 47690484284 (GitHub-Rechner), `ios-einreichen` 47691270014,
-Prüfung `21625499-eaed-4663-a247-5ae441e1369f`, WAITING_FOR_REVIEW. Liegt auf dem Branch
-`claude/relaxed-cray-nky5tt`, noch nicht in `main`.
+Prüfung `21625499-eaed-4663-a247-5ae441e1369f`, WAITING_FOR_REVIEW. Am 06.12.2026 nach `main` übernommen
+(Web-Deploy grün). Nach der Freigabe in AdMob „Verify app“ klicken.
 
 ### Version 1.1.5 — „Mehr von WellApps“ in den Store-Apps (25.11.2026)
 

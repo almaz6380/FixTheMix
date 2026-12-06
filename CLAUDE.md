@@ -94,7 +94,7 @@ Code auf seinem Rechner laufen.
 
 ### Version 1.1.6 — Website für AdMob (06.12.2026)
 
-Nur iOS, 1.1.6 (Build 8); Android bleibt bei vc7. Einziger Grund: Im App Store war keine
+Nur iOS wird eingereicht, 1.1.6 (Build 8). Android trägt dieselbe Nummer (vc8, die Release-Prüfung verlangt gleiche Versionen), wurde aber nicht hochgeladen. Einziger Grund: Im App Store war keine
 Marketing-URL eingetragen, und ohne sie findet AdMob die `app-ads.txt` nicht (FixTheMix iOS
 stand auf „Überprüfung nötig“, Werbung eingeschränkt). `scripts/asc-einreichen.py` setzt jetzt
 in jeder Sprache `marketingUrl` = `https://almaz6380.github.io` (dort liegt die app-ads.txt).

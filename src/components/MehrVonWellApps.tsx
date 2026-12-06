@@ -1,9 +1,11 @@
-// „Mehr von WellApps": die sechs anderen Apps desselben Studios, als Liste in
-// den Einstellungen. Eigenwerbung ohne Werbenetz — nichts wird nachgeladen,
-// kein Klick wird gezaehlt, die Symbole liegen im Bundle.
+// „Mehr von WellApps": die sechs anderen Apps desselben Studios und ganz oben
+// das Spieleportal WELLapps im Browser, als Liste in den Einstellungen.
+// Eigenwerbung ohne Werbenetz — nichts wird nachgeladen, kein Klick wird
+// gezaehlt, die Symbole liegen im Bundle.
 //
 // DIE LISTE WIRD IN ALLEN SIEBEN APPS GLEICH GEPFLEGT (Reihenfolge, Store-IDs,
-// Kurzzeilen). Die eigene App (`fixthemix`) steht hier nicht.
+// Kurzzeilen). Der Eintrag WELLapps (https://wellapps.app/) steht in jeder App
+// an erster Stelle. Die eigene App (`fixthemix`) steht hier nicht.
 //
 // Geoeffnet wird mit einem gewoehnlichen Link und `target="_blank"`: Capacitor
 // reicht jede Adresse, die nicht zur App gehoert, an das System weiter (iOS
@@ -18,6 +20,7 @@ import swaply from '../assets/wellapps/swaply.webp';
 import weltgeschichte from '../assets/wellapps/weltgeschichte.webp';
 import watten from '../assets/wellapps/watten.webp';
 import fullrep from '../assets/wellapps/fullrep.webp';
+import wellapps from '../assets/wellapps/wellapps.webp';
 
 type WellApp = {
   id: string;
@@ -25,10 +28,14 @@ type WellApp = {
   name: string | null;
   appStore: string;
   paket: string;
+  /** Feste Adresse fuer iOS und Android — ersetzt dann den Store-Link. */
+  url?: string;
   bild: string;
 };
 
 const APPS: WellApp[] = [
+  // Das Spieleportal im Browser: kein Store, deshalb `url` statt Store-IDs.
+  { id: 'wellapps', name: 'WELLapps', appStore: '', paket: '', url: 'https://wellapps.app/', bild: wellapps },
   { id: 'mahjong', name: 'Mahjong Royale', appStore: '6787721454', paket: 'com.mahjongroyale.app', bild: mahjong },
   { id: 'anigosha', name: 'Anigosha', appStore: '6797757350', paket: 'at.gallab.animequiz', bild: anigosha },
   { id: 'swaply', name: 'Swaply', appStore: '6787695557', paket: 'at.gallab.swaply', bild: swaply },
@@ -56,9 +63,9 @@ export default function MehrVonWellApps() {
       {APPS.map((a) => (
         <a
           key={a.id}
-          href={ios
+          href={a.url ?? (ios
             ? `https://apps.apple.com/app/id${a.appStore}`
-            : `https://play.google.com/store/apps/details?id=${a.paket}`}
+            : `https://play.google.com/store/apps/details?id=${a.paket}`)}
           target="_blank"
           rel="noopener noreferrer"
           // Als Stil und nicht als Klasse: `.einst-zeile` steht ungeschichtet in

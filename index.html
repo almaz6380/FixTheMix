@@ -1,6 +1,23 @@
 <!doctype html>
 <html lang="de">
   <head>
+    <!-- Web-Version -> WELLapps (Josef, 07.12.2026). Greift NUR auf der eigenen
+         Web-Adresse, nie in der App (dort ist der Host localhost) und nie auf
+         Rechts-/Store-Seiten. Bekannte Spielrouten leitet schon public/_redirects
+         per 302 um; das hier faengt die restlichen Pfade (SPA-Fallback) ab. -->
+    <script>
+      (function () {
+        try {
+          var c = window.Capacitor;
+          if (c && c.isNativePlatform && c.isNativePlatform()) return;
+          if (location.hostname !== 'fixthemix.almaz6380.workers.dev') return;
+          var p = location.pathname.toLowerCase();
+          if (/^\/(impressum|imprint|datenschutz|privacy|nutzungsbedingungen|terms|daten-loeschen|delete-data|support|links?|get|app|download|tiktok)/.test(p)) return;
+          if (/^\/\.well-known\//.test(p)) return;
+          location.replace('https://wellapps.app/spiel/2');
+        } catch (e) {}
+      })();
+    </script>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <!-- „Zum Home-Bildschirm hinzufuegen" auf iOS nimmt GENAU dieses Bild —

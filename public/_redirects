@@ -1,0 +1,17 @@
+# Web-Version leitet auf WELLapps um (Josef, 07.12.2026) — 302, damit es umkehrbar bleibt.
+# Nur Spielseiten. Rechtsseiten (/datenschutz, /impressum, /nutzungsbedingungen,
+# /daten-loeschen), app-ads.txt, Icons usw. bleiben hier. Die nativen Apps buendeln
+# dist/ lokal; Cloudflare-Regeln wirken dort nicht. Unbekannte Pfade faengt das
+# Skript oben in index.html ab (nur auf fixthemix.almaz6380.workers.dev).
+/               https://wellapps.app/spiel/2  302
+/index.html     https://wellapps.app/spiel/2  302
+/spiel          https://wellapps.app/spiel/2  302
+/spiel/         https://wellapps.app/spiel/2  302
+/tagesraetsel   https://wellapps.app/spiel/2  302
+/tagesraetsel/  https://wellapps.app/spiel/2  302
+/duell          https://wellapps.app/spiel/2  302
+/duell/         https://wellapps.app/spiel/2  302
+/level          https://wellapps.app/spiel/2  302
+/level/         https://wellapps.app/spiel/2  302
+/einstellungen  https://wellapps.app/spiel/2  302
+/einstellungen/ https://wellapps.app/spiel/2  302

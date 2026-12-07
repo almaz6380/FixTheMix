@@ -27,7 +27,6 @@ import {
   aendereEinwilligung, belohnungMoeglich, einwilligungAenderbar, zeigeBelohnungsVideo,
 } from '../lib/werbung.ts';
 import MehrVonWellApps from '../components/MehrVonWellApps.tsx';
-import { AUF_WELLAPPS } from '../lib/wellapps.ts';
 import {
   RECHTS_PFADE, rechtsTexte, type RechtsSchluessel,
 } from './legal/legalContent.ts';
@@ -249,10 +248,9 @@ export default function Einstellungen() {
       )}
 
       {/* Die anderen Apps des Studios. Hier und nur hier: nie im Spiel, nie in
-          einem Fenster, nie beim Start. Nicht auf WELLapps: dort oeffnet die
-          Sandbox des Portals keine neuen Fenster, die Links taeten nichts. */}
-      {!AUF_WELLAPPS && titel(t('wellapps.titel'))}
-      {!AUF_WELLAPPS && <MehrVonWellApps />}
+          einem Fenster, nie beim Start. */}
+      {titel(t('wellapps.titel'))}
+      <MehrVonWellApps />
 
       {/* Recht und Daten: eine Liste mit Pfeilen statt vier grosser Knoepfe. */}
       {titel(t('spiel.datenschutz'))}

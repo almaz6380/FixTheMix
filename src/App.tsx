@@ -47,6 +47,7 @@ import {
 } from './lib/duell.ts';
 import { werbefreiPruefen } from './lib/kauf.ts';
 import { vielleichtBewerten } from './lib/bewertung.ts';
+import { AUF_WELLAPPS } from './lib/wellapps.ts';
 import {
   belohnungMoeglich, levelBeendet, starteWerbung, videoGesehen, zeigeBelohnungsVideo,
   zeigeFaelligesInterstitial,
@@ -960,7 +961,8 @@ export default function App({ startModus = 'folge' }: Eigenschaften = {}) {
                   {t('spiel.duellNochmal')}
                 </button>
               ) : imTag ? (
-                <button type="button" onClick={teilen} className="knopf knopf-an">
+                // Auf WELLapps sperrt das Portal die Zwischenablage: kein Teilen.
+                !AUF_WELLAPPS && <button type="button" onClick={teilen} className="knopf knopf-an">
                   {t('spiel.teilen')}
                 </button>
               ) : (

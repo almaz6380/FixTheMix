@@ -92,7 +92,7 @@ Code auf seinem Rechner laufen.
 
 ## Aktueller Stand
 
-### Version 1.1.7 — vier Bars als Welten, App teilen (16.12.2026, vorbereitet)
+### Version 1.1.7 — vier Bars als Welten, App teilen (16.12.2026, ausgeliefert)
 
 iOS 1.1.7 (Build 9), Android 1.1.7 (vc9). Josefs Wahl: „Mehrere Bars als Welten“ und „App teilen: 30 Münzen am Tag“.
 - **Welten** (`src/lib/welten.ts`): Strandbar (Level 1–250), Eisdiele (251–500), Neon-Club (501–750), Winterhütte (751–999),
@@ -104,6 +104,10 @@ iOS 1.1.7 (Build 9), Android 1.1.7 (vc9). Josefs Wahl: „Mehrere Bars als Welte
   30 Münzen (`fixthemix.teilen.v1`), nur nach echtem Teilen (`@capacitor/share` → `navigator.share` → Zwischenablage).
   Link `get.html` (iPhone → App Store, Android → Play, sonst wellapps.app/spiel/2). Kein neuer Datenfluss.
 - **Mehr von WellApps**: + Batak, Schach, Worm Attack, LoonPop, Calcumeter, Tagebuch (ohne iOS-ID, auf Apple-Geräten ausgeblendet).
+**Ausgeliefert 16.12.2026** (Josefs „ja“; Claude veröffentlicht alles selbst, keine Handarbeit in den Konsolen):
+Android vc9 in Produktion an alle (`android-release` 49829982878, committet), iOS Build 9 (`ios-release` 49829988799)
+per `ios-einreichen` 49833496627 eingereicht (WAITING_FOR_REVIEW), Web über `main`, wellapps.app Spiel 2 = Version 27
+(hochgeladen mit `einstellen.mjs`, `dist/` ohne `_redirects`, danach selbst freigegeben).
 
 ### Version 1.1.6 — Website für AdMob (06.12.2026)
 

@@ -103,7 +103,11 @@
     "duellOptimum": "Tối ưu: {{n}} nước",
     "ton": "Bật/tắt âm thanh quầy bar",
     "symboleKurz": "Biểu tượng cho người mù màu",
-    "tonKurz": "Âm thanh quầy bar"
+    "tonKurz": "Âm thanh quầy bar",
+    "teilenApp": "Chia sẻ ứng dụng · +{{n}} xu",
+    "teilenAppFertig": "Chia sẻ ứng dụng",
+    "teilenMorgen": "Hôm nay đã chia sẻ – ngày mai lại được {{n}} xu",
+    "teilenText": "Chơi FixTheMix cùng mình – sắp xếp nước ép ở quầy bar:"
   },
   "farben": {
     "rot": "Dâu tây",
@@ -135,6 +139,14 @@
     "weltgeschichteName": "World History",
     "weltgeschichte": "Thời đại, dòng thời gian & câu đố",
     "watten": "Trò chơi bài cổ điển vùng Alps",
-    "fullrep": "Theo dõi tập luyện & dinh dưỡng"
+    "fullrep": "Theo dõi tập luyện & dinh dưỡng",
+    "batak": "Trò chơi bài Thổ Nhĩ Kỳ ở quán cà phê",
+    "schach": "Học cờ vua, câu đố & chơi trực tuyến",
+    "wormattack": "Đấu sâu trong đấu trường",
+    "loonpop": "Phiêu lưu khinh khí cầu với máy thổi lá",
+    "calcumeter": "Máy tính, tiền tệ & đơn vị",
+    "tagebuch": "Nhật ký riêng tư có viên nang thời gian",
+    "schachName": "Chess University",
+    "tagebuchName": "Daily Journal"
   }
 }

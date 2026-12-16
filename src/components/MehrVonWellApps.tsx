@@ -1,4 +1,4 @@
-// „Mehr von WellApps": die sechs anderen Apps desselben Studios und ganz oben
+// „Mehr von WellApps": die anderen Apps desselben Studios und ganz oben
 // das Spieleportal WELLapps im Browser, als Liste in den Einstellungen.
 // Eigenwerbung ohne Werbenetz — nichts wird nachgeladen, kein Klick wird
 // gezaehlt, die Symbole liegen im Bundle.
@@ -21,11 +21,17 @@ import weltgeschichte from '../assets/wellapps/weltgeschichte.webp';
 import watten from '../assets/wellapps/watten.webp';
 import fullrep from '../assets/wellapps/fullrep.webp';
 import wellapps from '../assets/wellapps/wellapps.webp';
+import batak from '../assets/wellapps/batak.webp';
+import schach from '../assets/wellapps/schach.webp';
+import wormattack from '../assets/wellapps/wormattack.webp';
+import loonpop from '../assets/wellapps/loonpop.webp';
+import calcumeter from '../assets/wellapps/calcumeter.webp';
+import tagebuch from '../assets/wellapps/tagebuch.webp';
 
 type WellApp = {
   id: string;
-  /** Fester Name — oder `null`, wenn er aus den Sprachdateien kommt. */
-  name: string | null;
+  /** Fester Name — oder der Schluessel in den Sprachdateien (`{ t: … }`). */
+  name: string | { t: string };
   appStore: string;
   paket: string;
   /** Feste Adresse fuer iOS und Android — ersetzt dann den Store-Link. */
@@ -40,9 +46,16 @@ const APPS: WellApp[] = [
   { id: 'anigosha', name: 'Anigosha', appStore: '6797757350', paket: 'at.gallab.animequiz', bild: anigosha },
   { id: 'swaply', name: 'Swaply', appStore: '6787695557', paket: 'at.gallab.swaply', bild: swaply },
   // Die einzige App, deren Name uebersetzt wird (`wellapps.weltgeschichteName`).
-  { id: 'weltgeschichte', name: null, appStore: '6811862606', paket: 'de.almaz.weltgeschichte', bild: weltgeschichte },
+  { id: 'weltgeschichte', name: { t: 'wellapps.weltgeschichteName' }, appStore: '6811862606', paket: 'de.almaz.weltgeschichte', bild: weltgeschichte },
   { id: 'watten', name: 'Watten & Schnapsen', appStore: '6800774882', paket: 'at.doppeldeutsch.karten', bild: watten },
   { id: 'fullrep', name: 'FullRep', appStore: '6788461300', paket: 'at.gallab.mypeak', bild: fullrep },
+  { id: 'batak', name: 'Kahvehane Batak', appStore: '6845198319', paket: 'com.kahvehanebatak.app', bild: batak },
+  { id: 'schach', name: { t: 'wellapps.schachName' }, appStore: '6846095638', paket: 'at.gallab.schach', bild: schach },
+  { id: 'wormattack', name: 'Worm Attack', appStore: '6842128809', paket: 'io.github.almaz6380.wormattack', bild: wormattack },
+  { id: 'loonpop', name: 'LoonPop', appStore: '6818854983', paket: 'at.gallab.loonpop', bild: loonpop },
+  { id: 'calcumeter', name: 'Calcumeter', appStore: '6821628971', paket: 'com.almaz6380.calcumeter', bild: calcumeter },
+  // Nur bei Google Play: ohne App-Store-ID auf iPhone/iPad ausgeblendet.
+  { id: 'tagebuch', name: { t: 'wellapps.tagebuchName' }, appStore: '', paket: 'io.github.almaz6380.tagebuch', bild: tagebuch },
 ];
 
 /** iPhone/iPad — als App oder im Browser. Ein iPad gibt sich als Mac aus und
@@ -60,7 +73,7 @@ export default function MehrVonWellApps() {
   const ios = istIos();
   return (
     <nav className="einst-karte flex flex-col" data-wellapps>
-      {APPS.map((a) => (
+      {APPS.filter((a) => a.url || !ios || a.appStore).map((a) => (
         <a
           key={a.id}
           href={a.url ?? (ios
@@ -82,7 +95,7 @@ export default function MehrVonWellApps() {
             className="h-12 w-12 flex-shrink-0 rounded-[22%]"
           />
           <span className="flex min-w-0 flex-col text-start">
-            <span className="break-words">{a.name ?? t('wellapps.weltgeschichteName')}</span>
+            <span className="break-words">{typeof a.name === 'string' ? a.name : t(a.name.t)}</span>
             <span className="font-sans text-[13px] leading-snug font-semibold break-words text-rauch">
               {t(`wellapps.${a.id}`)}
             </span>

@@ -30,8 +30,8 @@ API = 'https://api.appstoreconnect.apple.com'
 
 # Die Versionshinweise stehen auch in CLAUDE.md („Version 1.1.6“).
 NEU = {
-    'de': 'Kleine Verbesserungen und Fehlerbehebungen.',
-    'en': 'Small improvements and bug fixes.',
+    'de': 'Neu: vier Bars als Welten – Strandbar, Eisdiele, Neon-Club und Winterhütte, alle 250 Level eine neue. App teilen bringt einmal am Tag 30 Münzen. Mehr Apps von WellApps in den Einstellungen.',
+    'en': 'New: four bars as worlds – beach bar, ice cream parlour, neon club and winter cabin, a new one every 250 levels. Share the app once a day for 30 coins. More WellApps apps in the settings.',
 }
 
 # ⚠ Die Marketing-URL ist die „Entwickler-Website“, auf der AdMob die app-ads.txt

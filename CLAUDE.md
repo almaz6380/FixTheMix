@@ -92,6 +92,19 @@ Code auf seinem Rechner laufen.
 
 ## Aktueller Stand
 
+### Version 1.1.7 — vier Bars als Welten, App teilen (16.12.2026, vorbereitet)
+
+iOS 1.1.7 (Build 9), Android 1.1.7 (vc9). Josefs Wahl: „Mehrere Bars als Welten“ und „App teilen: 30 Münzen am Tag“.
+- **Welten** (`src/lib/welten.ts`): Strandbar (Level 1–250), Eisdiele (251–500), Neon-Club (501–750), Winterhütte (751–999),
+  `LEVEL_JE_WELT = 250`, `weltFuer(index)`. Rückwand und Tresen sind Gemini-Bilder von Josef
+  (`src/assets/welten/<id>-{wand,theke}.webp`, Rohbilder `tools/vorlagen/welten/`). `Rueckwand` zeigt mit `welt` das Bild,
+  sonst das alte SVG. Tresen über CSS-Variablen (`weltStil`, Klasse `.welt` an `<main>`): Bild oben in `--welt-theke-h`,
+  darunter Holz. Startseite nimmt die Welt des nächsten Levels; die Gäste-Silhouetten sind dort weg.
+- **App teilen** (`src/lib/appTeilen.ts`): Chip „+30“ oben auf der Startseite und Knopf in den Einstellungen, einmal am Ortstag
+  30 Münzen (`fixthemix.teilen.v1`), nur nach echtem Teilen (`@capacitor/share` → `navigator.share` → Zwischenablage).
+  Link `get.html` (iPhone → App Store, Android → Play, sonst wellapps.app/spiel/2). Kein neuer Datenfluss.
+- **Mehr von WellApps**: + Batak, Schach, Worm Attack, LoonPop, Calcumeter, Tagebuch (ohne iOS-ID, auf Apple-Geräten ausgeblendet).
+
 ### Version 1.1.6 — Website für AdMob (06.12.2026)
 
 Nur iOS wird eingereicht, 1.1.6 (Build 8). Android trägt dieselbe Nummer (vc8, die Release-Prüfung verlangt gleiche Versionen), wurde aber nicht hochgeladen. Einziger Grund: Im App Store war keine

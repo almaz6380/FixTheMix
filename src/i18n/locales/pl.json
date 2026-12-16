@@ -103,7 +103,11 @@
     "duellOptimum": "Optimum — ruchy: {{n}}",
     "ton": "Włącz lub wyłącz dźwięki baru",
     "symboleKurz": "Symbole dla daltonistów",
-    "tonKurz": "Dźwięki baru"
+    "tonKurz": "Dźwięki baru",
+    "teilenApp": "Udostępnij aplikację · +{{n}} monet",
+    "teilenAppFertig": "Udostępnij aplikację",
+    "teilenMorgen": "Dziś już udostępniono – jutro znowu {{n}} monet",
+    "teilenText": "Zagraj ze mną w FixTheMix – posortuj soki w barze:"
   },
   "farben": {
     "rot": "Truskawka",
@@ -135,6 +139,14 @@
     "weltgeschichteName": "Historia świata",
     "weltgeschichte": "Epoki, oś czasu i quiz",
     "watten": "Klasyczne alpejskie gry karciane",
-    "fullrep": "Dziennik treningu i diety"
+    "fullrep": "Dziennik treningu i diety",
+    "batak": "Turecka gra karciana w kawiarni",
+    "schach": "Nauka szachów, zadania i gry online",
+    "wormattack": "Pojedynki robaków na arenie",
+    "loonpop": "Przygoda balonu z dmuchawą do liści",
+    "calcumeter": "Kalkulator, waluty i jednostki",
+    "tagebuch": "Prywatny pamiętnik z kapsułą czasu",
+    "schachName": "Chess University",
+    "tagebuchName": "Daily Journal"
   }
 }

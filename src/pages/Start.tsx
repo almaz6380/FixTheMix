@@ -13,11 +13,12 @@
 // Fortschritt steht als eine Zeile da und nicht als Tabelle — wer weiterspielen
 // will, soll einen Knopf sehen und nicht eine Bilanz.
 
-import { useEffect } from 'react';
+import { appTeilen, heuteGeteilt, TEILEN_MUENZEN } from '../lib/appTeilen.ts';
+import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useNavigate } from 'react-router-dom';
 import { GlasKoerper } from '../components/Glas.tsx';
-import Gaeste from '../components/Gaeste.tsx';
+import { weltFuer, weltStil } from '../lib/welten.ts';
 import Rueckwand from '../components/Rueckwand.tsx';
 import { codeVon } from '../engine/farben.ts';
 import { ANZAHL_LEVEL } from '../engine/kurve.ts';
@@ -87,7 +88,14 @@ export default function Start() {
   const fortschritt = ladeFortschritt();
   const taeglich = ladeTaeglich();
   const bilanz = ladeBilanz();
-  const muenzen = ladeMuenzen();
+  const [muenzen, setMuenzen] = useState(() => ladeMuenzen());
+  const [geteilt, setGeteilt] = useState(() => heuteGeteilt());
+  const teilen = async () => {
+    const neu = await appTeilen(t('spiel.teilenText'));
+    if (neu === null) return;                       // abgebrochen: nichts
+    setGeteilt(true);
+    if (neu > 0) setMuenzen(neu);
+  };
 
   // Die Anzeige beim Oeffnen der App (lib/werbung.ts). Erst der Kaufstatus,
   // dann die Werbung — wie im Spielbildschirm: wer „Werbung entfernen" gekauft
@@ -115,10 +123,10 @@ export default function Start() {
   const anteil = Math.min(1, gesamtSterne / (ANZAHL_LEVEL * 3));
 
   return (
-    <main className="relative flex min-h-dvh flex-col overflow-hidden pt-[calc(env(safe-area-inset-top)+0.75rem)]">
+    <main className="welt relative flex min-h-dvh flex-col overflow-hidden pt-[calc(env(safe-area-inset-top)+0.75rem)]" style={weltStil(weltFuer(weiterLevel)) as React.CSSProperties}>
       {/* Die Bar hinter dem Titel: dieselbe Rueckwand wie im Spiel, die
           Lampen aber ganz aussen, neben dem Schriftzug. */}
-      <Rueckwand lampenX={[26, 364]} />
+      <Rueckwand lampenX={[26, 364]} welt={weltFuer(weiterLevel)} />
 
       {/* Oben: links, was ich habe (Muenzen — eine ANZEIGE, kein Knopf; bis
           zum 03.11.2026 stand sie als Kachel im Menue und sah antippbar aus),
@@ -136,6 +144,17 @@ export default function Start() {
           </svg>
           {muenzen}
         </div>
+        {/* App teilen: einmal am Tag 30 Muenzen (lib/appTeilen.ts) */}
+        {!geteilt && (
+          <button type="button" onClick={teilen} data-teilen="1"
+            aria-label={t('spiel.teilenApp', { n: TEILEN_MUENZEN })}
+            className="start-chip mr-auto ml-2 flex h-[40px] touch-manipulation items-center gap-1.5 rounded-full px-3 text-[14px] font-bold text-creme">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <circle cx="18" cy="5" r="2.6" /><circle cx="6" cy="12" r="2.6" /><circle cx="18" cy="19" r="2.6" /><path d="m8.3 10.8 7.4-4.4M8.3 13.2l7.4 4.4" />
+            </svg>
+            +{TEILEN_MUENZEN}
+          </button>
+        )}
         <Link
           to="/einstellungen"
           aria-label={t('spiel.einstellungen')}
@@ -165,7 +184,6 @@ export default function Start() {
           demselben Teil wie im Spiel: zwei Zeichnungen desselben Dings laufen
           immer auseinander. */}
       <div className="relative z-[1] flex flex-grow items-end justify-center gap-5 px-6" aria-hidden="true">
-        <Gaeste />
         {GLAESER.map((g, i) => (
           <div key={i} className="start-glas" style={{ width: `${g.breite}px` }}>
             <GlasKoerper fuellung={g.fuellung} hoehe={6} saat={i * 3 + 1} />

@@ -103,7 +103,11 @@
     "duellOptimum": "最短：{{n}}手",
     "ton": "バーの効果音オン/オフ",
     "symboleKurz": "色覚サポート記号",
-    "tonKurz": "バーの効果音"
+    "tonKurz": "バーの効果音",
+    "teilenApp": "アプリを共有 · +{{n}}コイン",
+    "teilenAppFertig": "アプリを共有",
+    "teilenMorgen": "今日は共有済み – 明日また{{n}}コイン",
+    "teilenText": "一緒にFixTheMixで遊ぼう – バーでジュースを仕分けよう："
   },
   "farben": {
     "rot": "イチゴ",
@@ -135,6 +139,14 @@
     "weltgeschichteName": "世界史",
     "weltgeschichte": "時代・年表・クイズ",
     "watten": "アルプス地方の伝統カードゲーム",
-    "fullrep": "トレーニングと食事の記録"
+    "fullrep": "トレーニングと食事の記録",
+    "batak": "喫茶店で遊ぶトルコのカードゲーム",
+    "schach": "チェスを学ぶ・パズル・オンライン対戦",
+    "wormattack": "アリーナでワーム対決",
+    "loonpop": "リーフブロワーで風船の冒険",
+    "calcumeter": "電卓・通貨・単位換算",
+    "tagebuch": "タイムカプセル付きの日記",
+    "schachName": "Chess University",
+    "tagebuchName": "Daily Journal"
   }
 }

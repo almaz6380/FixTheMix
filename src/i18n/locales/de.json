@@ -103,7 +103,11 @@
     "duellOptimum": "Optimum: {{n}} Züge",
     "ton": "Bar-Geräusche ein- oder ausschalten",
     "symboleKurz": "Symbole für Farbenblinde",
-    "tonKurz": "Bar-Geräusche"
+    "tonKurz": "Bar-Geräusche",
+    "teilenApp": "App teilen · +{{n}} Münzen",
+    "teilenAppFertig": "App teilen",
+    "teilenMorgen": "Heute schon geteilt – morgen wieder {{n}} Münzen",
+    "teilenText": "Spiel FixTheMix mit mir – sortier die Säfte in der Bar:"
   },
   "farben": {
     "rot": "Erdbeere",
@@ -135,6 +139,14 @@
     "weltgeschichteName": "Weltgeschichte",
     "weltgeschichte": "Epochen, Zeitleiste & Quiz",
     "watten": "Kartenspiele mit dem doppeldeutschen Blatt",
-    "fullrep": "Training & Ernährung tracken"
+    "fullrep": "Training & Ernährung tracken",
+    "batak": "Türkisches Kartenspiel im Kaffeehaus",
+    "schach": "Schach lernen, Rätsel & Online-Partien",
+    "wormattack": "Wurm-Duelle in der Arena",
+    "loonpop": "Ballon-Abenteuer mit dem Laubgebläse",
+    "calcumeter": "Rechner, Währungen & Einheiten",
+    "tagebuch": "Privates Tagebuch mit Zeitkapsel",
+    "schachName": "Schach Universität",
+    "tagebuchName": "Daily Journal"
   }
 }

@@ -103,7 +103,11 @@
     "duellOptimum": "Optimal: {{n}} langkah",
     "ton": "Suara bar aktif/nonaktif",
     "symboleKurz": "Simbol buta warna",
-    "tonKurz": "Suara bar"
+    "tonKurz": "Suara bar",
+    "teilenApp": "Bagikan aplikasi · +{{n}} koin",
+    "teilenAppFertig": "Bagikan aplikasi",
+    "teilenMorgen": "Sudah dibagikan hari ini – besok lagi {{n}} koin",
+    "teilenText": "Main FixTheMix bareng aku – urutkan jus di bar:"
   },
   "farben": {
     "rot": "Stroberi",
@@ -135,6 +139,14 @@
     "weltgeschichteName": "Sejarah Dunia",
     "weltgeschichte": "Zaman, lini masa & kuis",
     "watten": "Permainan kartu klasik dari Alpen",
-    "fullrep": "Pelacak latihan & nutrisi"
+    "fullrep": "Pelacak latihan & nutrisi",
+    "batak": "Permainan kartu Turki di kedai kopi",
+    "schach": "Belajar catur, teka-teki & main online",
+    "wormattack": "Duel cacing di arena",
+    "loonpop": "Petualangan balon dengan peniup daun",
+    "calcumeter": "Kalkulator, mata uang & satuan",
+    "tagebuch": "Buku harian pribadi dengan kapsul waktu",
+    "schachName": "Chess University",
+    "tagebuchName": "Daily Journal"
   }
 }

@@ -103,7 +103,11 @@
     "duellOptimum": "最少：{{n}} 步",
     "ton": "切換吧台音效",
     "symboleKurz": "色盲輔助符號",
-    "tonKurz": "酒吧音效"
+    "tonKurz": "酒吧音效",
+    "teilenApp": "分享應用程式 · +{{n}} 金幣",
+    "teilenAppFertig": "分享應用程式",
+    "teilenMorgen": "今天已分享——明天再得 {{n}} 金幣",
+    "teilenText": "和我一起玩 FixTheMix——在吧台整理果汁："
   },
   "farben": {
     "rot": "草莓",
@@ -135,6 +139,14 @@
     "weltgeschichteName": "世界歷史",
     "weltgeschichte": "時代、時間軸與問答",
     "watten": "阿爾卑斯經典紙牌遊戲",
-    "fullrep": "訓練與飲食記錄"
+    "fullrep": "訓練與飲食記錄",
+    "batak": "咖啡館裡的土耳其紙牌遊戲",
+    "schach": "學西洋棋、謎題和線上對局",
+    "wormattack": "競技場中的蟲蟲對決",
+    "loonpop": "用吹葉機帶氣球去冒險",
+    "calcumeter": "計算機、匯率和單位",
+    "tagebuch": "附時間膠囊的私密日記",
+    "schachName": "Chess University",
+    "tagebuchName": "Daily Journal"
   }
 }

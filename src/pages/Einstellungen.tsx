@@ -9,6 +9,7 @@
 // Eine eigene Adresse und kein Fenster ueber dem Spiel: aus den Einstellungen
 // heraus wird auf die Rechtstexte verlinkt, und die brauchen Adressen.
 
+import { appTeilen, heuteGeteilt, TEILEN_MUENZEN } from '../lib/appTeilen.ts';
 import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
@@ -95,6 +96,14 @@ export default function Einstellungen() {
     } else {
       setMeldung({ art: 'schlecht', text: kaufFehler(e.grund) });
     }
+  };
+
+  const [geteilt, setGeteilt] = useState(() => heuteGeteilt());
+  const teilen = async () => {
+    const neu = await appTeilen(t('spiel.teilenText'));
+    if (neu === null) return;                       // abgebrochen: nichts
+    setGeteilt(true);
+    if (neu > 0) { setMuenzen(neu); setMeldung({ art: 'gut', text: t('spiel.gewinn', { n: TEILEN_MUENZEN }) }); }
   };
 
   const videoFuerMuenzen = async () => {
@@ -204,6 +213,12 @@ export default function Einstellungen() {
             </svg>
             {t('spiel.muenzen', { n: muenzen })}
           </span>
+        </div>
+        <div className="einst-zeile flex-col items-stretch gap-1.5">
+          <button type="button" onClick={teilen} className="knopf knopf-bar min-h-[46px] px-4 text-[15px]" data-teilen={geteilt ? '0' : '1'}>
+            {geteilt ? t('spiel.teilenAppFertig') : t('spiel.teilenApp', { n: TEILEN_MUENZEN })}
+          </button>
+          {geteilt && <p className="px-1 text-xs text-rauch">{t('spiel.teilenMorgen', { n: TEILEN_MUENZEN })}</p>}
         </div>
         {videoMoeglich && (
           <div className="einst-zeile flex-col items-stretch gap-1.5">

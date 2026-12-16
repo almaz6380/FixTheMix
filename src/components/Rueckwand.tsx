@@ -24,7 +24,23 @@
  * Zeichnung. Im Spiel ueber dem Brett (92/298), auf dem Startbildschirm ganz
  * aussen neben dem Titel — dort waeren sie sonst mitten im Schriftzug.
  */
-export default function Rueckwand({ lampenX = [92, 298] }: { lampenX?: readonly number[] }) {
+import type { Welt } from '../lib/welten.ts';
+
+export default function Rueckwand({ lampenX = [92, 298], welt }: { lampenX?: readonly number[]; welt?: Welt }) {
+  /* Seit 16.12.2026: gemalte Rueckwand der jeweiligen Bar (siehe lib/welten.ts).
+     Das gezeichnete Regal unten bleibt als Rueckfall, falls keine Welt mitkommt. */
+  if (welt) {
+    return (
+      <div
+        className="rueckwand-bild"
+        data-welt={welt.id}
+        style={{
+          backgroundImage: `linear-gradient(180deg, rgba(8,12,22,${welt.schleier * 0.6}) 0%, rgba(8,12,22,${welt.schleier}) 55%, rgba(8,12,22,${Math.min(0.85, welt.schleier + 0.25)}) 100%), url(${welt.wand})`,
+        }}
+        aria-hidden="true"
+      />
+    );
+  }
   return (
     <svg
       className="rueckwand"

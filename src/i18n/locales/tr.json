@@ -103,7 +103,11 @@
     "duellOptimum": "En iyi: {{n}} hamle",
     "ton": "Bar seslerini aç/kapat",
     "symboleKurz": "Renk körü sembolleri",
-    "tonKurz": "Bar sesleri"
+    "tonKurz": "Bar sesleri",
+    "teilenApp": "Uygulamayı paylaş · +{{n}} jeton",
+    "teilenAppFertig": "Uygulamayı paylaş",
+    "teilenMorgen": "Bugün paylaşıldı – yarın yine {{n}} jeton",
+    "teilenText": "Benimle FixTheMix oyna – bardaki meyve sularını sırala:"
   },
   "farben": {
     "rot": "Çilek",
@@ -135,6 +139,14 @@
     "weltgeschichteName": "Dünya Tarihi",
     "weltgeschichte": "Çağlar, zaman çizelgesi ve quiz",
     "watten": "Klasik Alp kart oyunları",
-    "fullrep": "Antrenman ve beslenme takibi"
+    "fullrep": "Antrenman ve beslenme takibi",
+    "batak": "Kahvehanede Türk kart oyunu",
+    "schach": "Satranç öğren, bulmacalar ve online oyunlar",
+    "wormattack": "Arenada solucan düelloları",
+    "loonpop": "Yaprak üfleyiciyle balon macerası",
+    "calcumeter": "Hesap makinesi, döviz ve birimler",
+    "tagebuch": "Zaman kapsüllü özel günlük",
+    "schachName": "Chess University",
+    "tagebuchName": "Daily Journal"
   }
 }

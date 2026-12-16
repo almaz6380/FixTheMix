@@ -20,6 +20,7 @@ import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import Brett, { GUSS_ANKUNFT, KIPP_MS, type Guss } from './components/Brett.tsx';
 import Rueckwand from './components/Rueckwand.tsx';
+import { weltFuer, weltStil } from './lib/welten.ts';
 import { Partie } from './engine/verlauf.ts';
 import { festgefahren } from './engine/loeser.ts';
 import { tagLevel, tagesNummer } from './engine/tagesraetsel.ts';
@@ -626,12 +627,12 @@ export default function App({ startModus = 'folge' }: Eigenschaften = {}) {
     /* `.buehne` schneidet ab: der Tresen laeuft bewusst ueber die Brettbreite
        und bis unter den Bildrand hinaus (siehe `.theke`). Die Fenster darueber sind `fixed` und bleiben davon
        unberuehrt — die haengen am Bildschirm, nicht an <main>. */
-    <main className="buehne flex min-h-dvh flex-col" data-takt={takt}
+    <main className="buehne welt flex min-h-dvh flex-col" data-takt={takt} style={weltStil(weltFuer(index)) as React.CSSProperties}
       /* Die volle Duellnummer, nicht die gekuerzte aus der Kopfzeile:
          der Oberflaechentest baut daraus Brett und Gegner selbst nach
          und prueft, ob die App dasselbe Ergebnis zeigt wie die Engine. */
       data-duell-nummer={imDuell ? duellNummer : undefined}>
-      <Rueckwand />
+      <Rueckwand welt={weltFuer(index)} />
       <header className="flex flex-shrink-0 items-center justify-between gap-2 px-4 pt-[calc(env(safe-area-inset-top)+0.9rem)] pb-2">
         <button
           type="button"

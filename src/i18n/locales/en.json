@@ -103,7 +103,11 @@
     "duellOptimum": "Optimum: {{n}} moves",
     "ton": "Turn bar sounds on or off",
     "symboleKurz": "Colour-blind symbols",
-    "tonKurz": "Bar sounds"
+    "tonKurz": "Bar sounds",
+    "teilenApp": "Share app · +{{n}} coins",
+    "teilenAppFertig": "Share app",
+    "teilenMorgen": "Shared today – {{n}} coins again tomorrow",
+    "teilenText": "Play FixTheMix with me – sort the juices at the bar:"
   },
   "farben": {
     "rot": "Strawberry",
@@ -135,6 +139,14 @@
     "weltgeschichteName": "World History",
     "weltgeschichte": "Eras, timeline & quiz",
     "watten": "Classic Alpine card games",
-    "fullrep": "Workout & nutrition tracker"
+    "fullrep": "Workout & nutrition tracker",
+    "batak": "Turkish card game in the coffee house",
+    "schach": "Learn chess, puzzles & online games",
+    "wormattack": "Worm duels in the arena",
+    "loonpop": "Balloon adventure with a leaf blower",
+    "calcumeter": "Calculator, currencies & units",
+    "tagebuch": "Private diary with time capsule",
+    "schachName": "Chess University",
+    "tagebuchName": "Daily Journal"
   }
 }

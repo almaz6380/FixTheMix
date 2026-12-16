@@ -103,7 +103,11 @@
     "duellOptimum": "Beste: {{n}} zetten",
     "ton": "Bargeluiden aan/uit",
     "symboleKurz": "Symbolen voor kleurenblinden",
-    "tonKurz": "Bargeluiden"
+    "tonKurz": "Bargeluiden",
+    "teilenApp": "App delen · +{{n}} munten",
+    "teilenAppFertig": "App delen",
+    "teilenMorgen": "Vandaag al gedeeld – morgen weer {{n}} munten",
+    "teilenText": "Speel FixTheMix met mij – sorteer de sappen in de bar:"
   },
   "farben": {
     "rot": "Aardbei",
@@ -135,6 +139,14 @@
     "weltgeschichteName": "Wereldgeschiedenis",
     "weltgeschichte": "Tijdperken, tijdlijn & quiz",
     "watten": "Klassieke kaartspellen uit de Alpen",
-    "fullrep": "Training & voeding bijhouden"
+    "fullrep": "Training & voeding bijhouden",
+    "batak": "Turks kaartspel in het koffiehuis",
+    "schach": "Schaken leren, puzzels & online partijen",
+    "wormattack": "Wormenduels in de arena",
+    "loonpop": "Ballonavontuur met een bladblazer",
+    "calcumeter": "Rekenmachine, valuta & eenheden",
+    "tagebuch": "Privédagboek met tijdcapsule",
+    "schachName": "Chess University",
+    "tagebuchName": "Daily Journal"
   }
 }

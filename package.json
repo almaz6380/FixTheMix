@@ -1,7 +1,7 @@
 {
   "name": "fixthemix",
   "private": true,
-  "version": "1.1.6",
+  "version": "1.1.7",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -17,6 +17,7 @@
     "@capacitor/android": "^8.5.2",
     "@capacitor/core": "^8.5.2",
     "@capacitor/ios": "^8.5.2",
+    "@capacitor/share": "^8.0.3",
     "@revenuecat/purchases-capacitor": "^13.6.1",
     "@tailwindcss/vite": "^4.3.3",
     "i18next": "^26.3.6",

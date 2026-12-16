@@ -103,7 +103,11 @@
     "duellOptimum": "最少：{{n}} 步",
     "ton": "开关吧台音效",
     "symboleKurz": "色盲辅助符号",
-    "tonKurz": "酒吧音效"
+    "tonKurz": "酒吧音效",
+    "teilenApp": "分享应用 · +{{n}} 金币",
+    "teilenAppFertig": "分享应用",
+    "teilenMorgen": "今天已分享——明天再得 {{n}} 金币",
+    "teilenText": "和我一起玩 FixTheMix——在吧台整理果汁："
   },
   "farben": {
     "rot": "草莓",
@@ -135,6 +139,14 @@
     "weltgeschichteName": "世界历史",
     "weltgeschichte": "时代、时间线与问答",
     "watten": "阿尔卑斯经典纸牌游戏",
-    "fullrep": "训练与饮食记录"
+    "fullrep": "训练与饮食记录",
+    "batak": "咖啡馆里的土耳其纸牌游戏",
+    "schach": "学国际象棋、谜题和在线对局",
+    "wormattack": "竞技场中的蠕虫对决",
+    "loonpop": "用吹叶机带气球去冒险",
+    "calcumeter": "计算器、汇率和单位",
+    "tagebuch": "带时间胶囊的私密日记",
+    "schachName": "Chess University",
+    "tagebuchName": "Daily Journal"
   }
 }

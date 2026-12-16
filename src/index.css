@@ -933,6 +933,35 @@ body {
   pointer-events: none;
 }
 
+/* Gemalte Rueckwand (seit 16.12.2026, eine je Bar): fuellt den ganzen Schirm hinter
+   allem. `cover` von oben, damit Lampen und Regal immer zu sehen sind; der untere,
+   ruhige Teil des Bildes liegt hinter dem Brett oder wird vom Tresen verdeckt. */
+.rueckwand-bild {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-position: center top;
+  background-size: cover;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+/* Gemalter Tresen der Bar: Streifen oben (wiederholt nach links und rechts, von der
+   Mitte aus), darunter die Front in der Farbe der Welt, nach unten dunkler.
+   Die Variablen setzt `weltStil()` an <main>; ohne sie bleibt das Holz von oben. */
+.welt .theke,
+.welt .start-tresen {
+  background:
+    var(--welt-theke) center top / auto var(--welt-theke-h) repeat-x,
+    linear-gradient(180deg, var(--welt-grund) 0, var(--welt-grund) var(--welt-theke-h), #1d1310 calc(var(--welt-theke-h) + 340px), #1d1310 100%);
+}
+.welt .start-tresen { padding-top: calc(var(--welt-theke-h) + 16px); }
+.welt .theke::before,
+.welt .theke::after,
+.welt .start-reling {
+  display: none;
+}
+
 /* --- Der Sieg -------------------------------------------------------------- */
 /*
    Erst das Brett, dann die Karte. Bis zum 01.10.2026 verschwand das geloeste
